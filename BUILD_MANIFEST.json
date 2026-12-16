@@ -1,0 +1,11 @@
+{
+  "node": "22971520-65a0-4178-8759-4d187cbe12b0",
+  "repo": "FacePrintPay/22971520-65a0-4178-8759-4d187cbe12b0",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/22971520-65a0-4178-8759-4d187cbe12b0_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 21,
+  "ts": "2026-12-16T12:58:17Z"
+}
