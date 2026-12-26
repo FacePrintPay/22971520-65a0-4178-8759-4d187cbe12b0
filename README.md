@@ -1,16 +1,15 @@
 # 22971520-65a0-4178-8759-4d187cbe12b0
 
-**Sovereign AIOS Node** • `FacePrintPay/22971520-65a0-4178-8759-4d187cbe12b0` • License: `Apache-2.0`
+22971520-65a0-4178-8759-4d187cbe12b0 — Enterprise Sovereign AIOS Node in Constellation-25 & FacePrintPay (Cygel Sampson White / #MrGGTP). Exposes 1 verified DB capabilities and 38 tracked modules with RPA + NLP build automation.
 
-## Sovereign AIOS Vertical Integration
-- **Layer:** `LAYER_3_PORTALS_CANVAS` — End-user web portal, interactive canvas & sponsorship UI.
-- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=22971520-65a0-4178-8759-4d187cbe12b0&repo=FacePrintPay/22971520-65a0-4178-8759-4d187cbe12b0)
-- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=22971520-65a0-4178-8759-4d187cbe12b0&repo=FacePrintPay/22971520-65a0-4178-8759-4d187cbe12b0)
-- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
-- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/22971520-65a0-4178-8759-4d187cbe12b0_aios.ipynb` | `Dockerfile` | `vercel.json`
+## 5-Stage RPA + NLP Build Flow
+1. Instruction Input & Schema Boot (`./entrypoint_chain.sh`)
+2. NLP Analysis & Biometric Auth (FacePrintPay)
+3. Portal & Canvas Generation (`index.html`, `canvas.html`, `sponsorship.html`)
+4. Build & Packaging (`Dockerfile`, `SHA256SUMS`)
+5. Deployment & Total Recall (`c25-total-recall-manifest.json`)
 
-## Verified Codebase Stack (21 Files)
-`{"HTML": 6, "SQL": 1, "Shell": 2}`
-
-## Parental Context
-- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
+## Verified Capabilities (`master_index.db`)
+| Domain | Method | Endpoint | Source |
+|---|---|---|---|
+| `infra_devops` | `GET` | `/api/health` | `app.py` |
